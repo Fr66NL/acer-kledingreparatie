@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Acer Kledingreparatie | Vakkundige kledingreparatie in Rotterdam</title>
+<meta name="description" content="Acer Kledingreparatie aan de Mijnsherenlaan 206 in Rotterdam. Ruim 20 jaar ervaring in inkorten, innemen, ritsen vervangen, pakken, bruidskleding en gordijnen.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1a33;--navy2:#0f2747;--blue:#1e5eff;--sky:#4da3ff;--ice:#e8f1ff;--text:#14213d;--muted:#5b6b82;--white:#fff;--gold:#f2c46d}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;color:var(--text);background:#f6f9ff;line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.15}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:15px 26px;border-radius:12px;font-weight:600;font-size:15px;transition:.25s;cursor:pointer;border:0}
+.btn-primary{background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;box-shadow:0 10px 30px rgba(30,94,255,.35)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 16px 40px rgba(30,94,255,.45)}
+.btn-light{background:rgba(255,255,255,.1);color:#fff;border:1px solid rgba(255,255,255,.3);backdrop-filter:blur(6px)}
+.btn-light:hover{background:rgba(255,255,255,.2)}
+
+/* topbar + nav */
+.topbar{background:var(--navy);color:#b9cbe6;font-size:13.5px}
+.topbar .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:9px;padding-bottom:9px;flex-wrap:wrap}
+.topbar b{color:#fff;font-weight:600}
+nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);backdrop-filter:blur(12px);border-bottom:1px solid #e3ebf7;transition:.3s}
+nav.scrolled{box-shadow:0 8px 30px rgba(10,26,51,.08)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:76px}
+.brand{display:flex;align-items:center;gap:12px}
+.brand .mark{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,var(--navy2),var(--blue));display:grid;place-items:center;color:#fff;font-size:22px;box-shadow:0 6px 18px rgba(30,94,255,.3)}
+.brand b{font-family:"Playfair Display",serif;font-size:21px;display:block;line-height:1.1}
+.brand small{font-size:12px;color:var(--muted);letter-spacing:1.5px;text-transform:uppercase}
+.menu{display:flex;gap:30px;font-weight:500;font-size:15px}
+.menu a{position:relative;color:#33415c}
+.menu a:after{content:"";position:absolute;left:0;bottom:-6px;width:0;height:2px;background:var(--blue);transition:.25s}
+.menu a:hover:after{width:100%}
+.burger{display:none;background:none;border:0;font-size:26px;cursor:pointer}
+
+/* hero */
+.hero{position:relative;min-height:88vh;padding:70px 0 130px;display:flex;align-items:center;color:#fff;overflow:hidden;background:var(--navy)}
+.hero-bg{position:absolute;inset:-60px;background:url("https://images.unsplash.com/photo-1606501126768-b78d4569d3f9?auto=format&fit=crop&w=1920&q=80") center/cover;transform:scale(1.08);will-change:transform}
+.hero:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(105deg,rgba(10,26,51,.96) 0%,rgba(10,26,51,.85) 45%,rgba(15,39,71,.45) 100%)}
+.hero .wrap{position:relative;z-index:2;display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center;width:100%}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:8px 16px;border-radius:40px;background:rgba(77,163,255,.15);border:1px solid rgba(77,163,255,.4);font-size:14px;color:#cfe3ff;margin-bottom:24px}
+.pill i{width:8px;height:8px;border-radius:50%;background:#3ee08f;box-shadow:0 0 0 4px rgba(62,224,143,.25)}
+.hero h1{font-size:clamp(40px,5.6vw,68px);margin-bottom:22px}
+.hero h1 span{background:linear-gradient(90deg,var(--sky),#9fd0ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero p.lead{font-size:19px;color:#c8d6ec;max-width:560px;margin-bottom:34px}
+.hero .cta{display:flex;gap:14px;flex-wrap:wrap}
+.trust{display:flex;gap:34px;margin-top:46px;flex-wrap:wrap}
+.trust div b{display:block;font-size:30px;font-family:"Playfair Display",serif;color:#fff}
+.trust div span{font-size:13.5px;color:#9fb3d1}
+#spool{width:100%;height:460px;cursor:grab}
+.scene-hint{text-align:center;font-size:12.5px;color:#9fb3d1;margin-top:-10px}
+
+/* sections */
+section{padding:100px 0}
+.head{text-align:center;max-width:680px;margin:0 auto 60px}
+.eyebrow{display:inline-block;color:var(--blue);font-weight:700;letter-spacing:2px;text-transform:uppercase;font-size:12.5px;margin-bottom:12px}
+.head h2{font-size:clamp(32px,4vw,46px);margin-bottom:14px;color:var(--navy)}
+.head p{color:var(--muted);font-size:17px}
+
+/* usp strip */
+.usp{margin-top:-60px;position:relative;z-index:5;padding:0}
+.usp .box{background:#fff;border-radius:20px;box-shadow:0 25px 60px rgba(10,26,51,.12);display:grid;grid-template-columns:repeat(4,1fr)}
+.usp .item{padding:30px 26px;display:flex;gap:14px;align-items:flex-start;border-right:1px solid #edf2fa}
+.usp .item:last-child{border:0}
+.usp .ic{flex:none;width:46px;height:46px;border-radius:12px;background:var(--ice);display:grid;place-items:center;font-size:21px}
+.usp h4{font-size:15.5px;margin-bottom:2px}
+.usp p{font-size:13.5px;color:var(--muted)}
+
+/* services 3D tilt cards */
+.services{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;perspective:1200px}
+.svc{background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 12px 35px rgba(10,26,51,.08);transform-style:preserve-3d;transition:transform .15s ease-out, box-shadow .3s}
+.svc:hover{box-shadow:0 30px 60px rgba(10,26,51,.18)}
+.svc .ph{background-color:#0f2747;height:200px;background-size:cover;background-position:center;position:relative;transform:translateZ(30px)}
+.svc .ph:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 40%,rgba(10,26,51,.55))}
+.svc .num{position:absolute;left:20px;bottom:14px;z-index:2;color:#fff;font-family:"Playfair Display",serif;font-size:15px;letter-spacing:1px}
+.svc .body{padding:26px 26px 30px;transform:translateZ(20px)}
+.svc h3{font-size:22px;margin-bottom:10px;color:var(--navy)}
+.svc p{color:var(--muted);font-size:15px}
+.svc ul{list-style:none;margin-top:14px;font-size:14px;color:#33415c}
+.svc li{padding:4px 0 4px 24px;position:relative}
+.svc li:before{content:"";position:absolute;left:0;top:11px;width:12px;height:6px;border-left:2px solid var(--blue);border-bottom:2px solid var(--blue);transform:rotate(-45deg)}
+
+/* about */
+.about{background:#fff}
+.about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
+.stack{position:relative;height:540px;perspective:1000px}
+.stack .p1,.stack .p2{position:absolute;border-radius:22px;background-size:cover;background-position:center;box-shadow:0 30px 70px rgba(10,26,51,.25)}
+.stack .p1{left:0;top:0;width:78%;height:82%;background-image:url("https://images.unsplash.com/photo-1626274890657-e28d5b65b04b?auto=format&fit=crop&w=900&q=80");transform:rotateY(8deg)}
+.stack .p2{right:0;bottom:0;width:52%;height:52%;background-image:url("https://images.unsplash.com/photo-1578353022142-09264fd64295?auto=format&fit=crop&w=700&q=80");border:8px solid #fff;transform:rotateY(-10deg) translateZ(40px)}
+.badge{position:absolute;left:6%;bottom:6%;z-index:3;background:linear-gradient(135deg,var(--navy2),var(--blue));color:#fff;border-radius:18px;padding:20px 24px;box-shadow:0 20px 40px rgba(30,94,255,.35);animation:float 5s ease-in-out infinite}
+.badge b{font-family:"Playfair Display",serif;font-size:38px;display:block;line-height:1}
+.badge span{font-size:13px;color:#cfe0ff}
+@keyframes float{50%{transform:translateY(-12px)}}
+.about h2{font-size:clamp(32px,4vw,44px);color:var(--navy);margin-bottom:20px}
+.about p{color:var(--muted);margin-bottom:16px;font-size:16.5px}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:28px 0 34px}
+.fact{display:flex;gap:12px;align-items:center;background:#f6f9ff;border:1px solid #e3ebf7;border-radius:14px;padding:14px 16px;font-weight:600;font-size:14.5px}
+.fact span{font-size:20px}
+
+/* process */
+.process{background:linear-gradient(180deg,var(--navy),var(--navy2));color:#fff;position:relative;overflow:hidden}
+.process:before{content:"";position:absolute;width:600px;height:600px;border-radius:50%;background:radial-gradient(circle,rgba(30,94,255,.35),transparent 70%);top:-250px;right:-150px}
+.process .head h2{color:#fff}.process .head p{color:#a9bcd8}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;position:relative}
+.step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:20px;padding:32px 26px;transition:.3s}
+.step:hover{background:rgba(255,255,255,.09);transform:translateY(-6px)}
+.step .n{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,var(--blue),var(--sky));display:grid;place-items:center;font-family:"Playfair Display",serif;font-size:22px;margin-bottom:20px;box-shadow:0 10px 25px rgba(30,94,255,.4)}
+.step h3{font-size:21px;margin-bottom:8px}
+.step p{color:#a9bcd8;font-size:14.5px}
+
+/* gallery parallax */
+.gallery{display:grid;grid-template-columns:2fr 1fr 1fr;grid-template-rows:240px 240px;gap:18px}
+.g{background-color:#0f2747;border-radius:18px;background-size:cover;background-position:center;position:relative;overflow:hidden;transition:.4s}
+.g:hover{transform:scale(1.02)}
+.g span{position:absolute;left:16px;bottom:14px;background:rgba(255,255,255,.92);color:var(--navy);font-weight:600;font-size:13px;padding:6px 12px;border-radius:30px}
+.g1{grid-row:span 2;background-image:url("https://images.unsplash.com/photo-1593032465175-481ac7f401a0?auto=format&fit=crop&w=1000&q=80")}
+.g2{background-image:url("https://images.unsplash.com/photo-1497997092403-f091fcf5b6c4?auto=format&fit=crop&w=600&q=80")}
+.g3{background-image:url("https://images.unsplash.com/photo-1568288796918-03e7d93306bd?auto=format&fit=crop&w=600&q=80")}
+.g4{grid-column:span 2;background-image:url("https://images.unsplash.com/photo-1598808503746-f34c53b9323e?auto=format&fit=crop&w=1000&q=80")}
+
+/* faq */
+.faq{max-width:820px;margin:0 auto}
+details{background:#fff;border:1px solid #e3ebf7;border-radius:16px;margin-bottom:14px;padding:0 26px;transition:.3s}
+details[open]{box-shadow:0 15px 40px rgba(10,26,51,.08);border-color:#cddcf5}
+summary{list-style:none;cursor:pointer;padding:22px 0;font-weight:600;font-size:16.5px;display:flex;justify-content:space-between;gap:20px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-size:24px;color:var(--blue);line-height:1;transition:.3s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding-bottom:22px;color:var(--muted)}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:30px}
+.ccard{background:linear-gradient(150deg,var(--navy),var(--navy2) 60%,#17408a);color:#fff;border-radius:24px;padding:44px;position:relative;overflow:hidden}
+.ccard:after{content:"✂";position:absolute;right:-20px;bottom:-60px;font-size:240px;opacity:.06;transform:rotate(-20deg)}
+.ccard h2{font-size:36px;margin-bottom:10px}
+.ccard>p{color:#a9bcd8;margin-bottom:30px}
+.row{display:flex;gap:16px;align-items:flex-start;margin-bottom:22px}
+.row .ic{flex:none;width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.1);display:grid;place-items:center;font-size:19px}
+.row small{display:block;color:#8fa6c8;font-size:12.5px;text-transform:uppercase;letter-spacing:1px}
+.row b{font-size:16.5px;font-weight:600}
+.hours{width:100%;border-collapse:collapse;font-size:14.5px;margin-top:6px}
+.hours td{padding:5px 0;color:#d6e2f5}
+.hours td:last-child{text-align:right}
+.hours tr.today td{color:#fff;font-weight:700}
+.status{display:inline-block;margin-top:8px;font-size:13px;padding:4px 12px;border-radius:30px;background:rgba(62,224,143,.15);color:#7ff0b6}
+.status.closed{background:rgba(255,107,107,.15);color:#ffb0b0}
+.map{border-radius:24px;overflow:hidden;box-shadow:0 20px 50px rgba(10,26,51,.12);min-height:460px}
+.map iframe{width:100%;height:100%;min-height:460px;border:0;filter:saturate(.9)}
+
+/* cta band */
+.band{padding:0 0 100px}
+.band .box{background:linear-gradient(120deg,var(--blue),var(--sky));border-radius:26px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:30px;color:#fff;box-shadow:0 30px 60px rgba(30,94,255,.3)}
+.band h2{font-size:clamp(26px,3.4vw,38px)}
+.band p{color:#e3eeff;margin-top:6px}
+.band .btn{background:#fff;color:var(--blue);font-size:17px}
+
+footer{background:var(--navy);color:#8fa6c8;padding:50px 0 30px;font-size:14px}
+footer .top{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;padding-bottom:30px;border-bottom:1px solid rgba(255,255,255,.08)}
+footer .brand b{color:#fff}
+footer .bottom{padding-top:22px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px}
+
+.reveal{opacity:0;transform:translateY(40px);transition:opacity .8s ease, transform .8s ease}
+.reveal.show{opacity:1;transform:none}
+.callfab{position:fixed;right:22px;bottom:22px;z-index:60;width:60px;height:60px;border-radius:50%;background:linear-gradient(135deg,var(--blue),var(--sky));color:#fff;display:grid;place-items:center;font-size:24px;box-shadow:0 12px 30px rgba(30,94,255,.5);animation:pulse 2.5s infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(30,94,255,.5)}70%{box-shadow:0 0 0 18px rgba(30,94,255,0)}100%{box-shadow:0 0 0 0 rgba(30,94,255,0)}}
+
+@media(max-width:980px){
+ .hero .wrap,.about .wrap,.contact .wrap{grid-template-columns:1fr}
+ #spool{height:320px}
+ .usp .box{grid-template-columns:1fr 1fr}.usp .item:nth-child(2){border-right:0}
+ .services{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}
+ .menu{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;padding:20px 24px;gap:16px;box-shadow:0 20px 30px rgba(0,0,0,.08)}
+ .menu.open{display:flex}.burger{display:block}
+ nav .btn-primary{display:none}
+ .stack{height:420px}
+ .band .box{flex-direction:column;text-align:center;padding:40px 28px}
+}
+@media(max-width:620px){
+ .services,.steps,.usp .box,.facts{grid-template-columns:1fr}
+ .usp .item{border-right:0;border-bottom:1px solid #edf2fa}
+ .gallery{grid-template-columns:1fr 1fr;grid-template-rows:180px 180px 180px}
+ .g1{grid-row:span 1;grid-column:span 2}.g4{grid-column:span 2}
+ section{padding:70px 0}.ccard{padding:30px}
+ .topbar .wrap{justify-content:center}.topbar .hide-m{display:none}
+}
+
+/* reviews */
+.reviews{background:#fff}
+.rhead{display:flex;justify-content:center;margin-bottom:46px}
+.gbadge{display:inline-flex;align-items:center;gap:18px;background:#f6f9ff;border:1px solid #e3ebf7;border-radius:18px;padding:18px 28px;transition:.25s}
+.gbadge:hover{box-shadow:0 15px 40px rgba(10,26,51,.1);transform:translateY(-3px)}
+.gbadge .score{font-family:"Playfair Display",serif;font-size:46px;font-weight:700;color:var(--navy);line-height:1}
+.stars{color:#fbbc04;font-size:20px;letter-spacing:2px}
+.gbadge small{display:block;color:var(--muted);font-size:13.5px}
+.rgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:22px;perspective:1200px}
+.rv{background:#f6f9ff;border:1px solid #e3ebf7;border-radius:20px;padding:28px 24px;position:relative;transform-style:preserve-3d;transition:transform .15s ease-out,box-shadow .3s}
+.rv:hover{box-shadow:0 25px 50px rgba(10,26,51,.12)}
+.rv:before{content:"\201C";position:absolute;right:20px;top:4px;font-family:"Playfair Display",serif;font-size:80px;color:rgba(30,94,255,.15);line-height:1}
+.rv p{font-size:15px;color:#33415c;margin:18px 0 16px}
+.rv span{font-size:13px;color:var(--muted);font-weight:600}
+.rnote{text-align:center;color:var(--muted);font-size:13px;margin-top:24px}
+@media(max-width:980px){.rgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:620px){.rgrid{grid-template-columns:1fr}.gbadge{flex-direction:column;text-align:center;gap:6px}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div class="wrap">
+  <div>📍 Mijnsherenlaan 206, 3083 BZ Rotterdam</div>
+  <div class="hide-m">🕘 Ma–Vr 9:00–18:00 · Za 9:00–17:00</div>
+  <div>📞 <b><a href="tel:+31643041864">06-43041864</a></b></div>
+</div></div>
+
+<nav id="nav"><div class="wrap">
+  <a href="#" class="brand"><div class="mark">✂</div><div><b>Acer</b><small>Kledingreparatie</small></div></a>
+  <div class="menu" id="menu">
+    <a href="#diensten">Diensten</a><a href="#over">Over ons</a><a href="#werkwijze">Werkwijze</a><a href="#reviews">Reviews</a><a href="#vragen">Vragen</a><a href="#contact">Contact</a>
+  </div>
+  <a href="tel:+31643041864" class="btn btn-primary">📞 Bel direct</a>
+  <button class="burger" id="burger" aria-label="Menu">☰</button>
+</div></nav>
+
+<header class="hero">
+  <div class="hero-bg" id="heroBg"></div>
+  <div class="wrap">
+    <div>
+      <div class="pill"><i></i> <span id="openNow">Vakmanschap sinds 2015 in Rotterdam-Zuid</span></div>
+      <h1>Uw kleding, <span>perfect hersteld</span> door een echte vakman</h1>
+      <p class="lead">Van een broek inkorten tot het vermaken van een bruidsjurk: bij Acer Kledingreparatie wordt elk kledingstuk met zorg en precisie behandeld. Ruim 20 jaar ervaring, eerlijk advies en vakwerk waar u op kunt rekenen.</p>
+      <div class="cta">
+        <a href="tel:+31643041864" class="btn btn-primary">📞 Bel 06-43041864</a>
+        <a href="#diensten" class="btn btn-light">Bekijk onze diensten →</a>
+      </div>
+      <div class="trust">
+        <div><b>20+</b><span>jaar vakervaring</span></div>
+        <div><b>2015</b><span>in Rotterdam</span></div>
+        <div><b>4,9★</b><span>op Google</span></div><div><b>6</b><span>dagen per week open</span></div>
+      </div>
+    </div>
+    <div>
+      <canvas id="spool"></canvas>
+      <p class="scene-hint">↻ Sleep om de garenklos te draaien</p>
+    </div>
+  </div>
+</header>
+
+<section class="usp"><div class="wrap"><div class="box reveal">
+  <div class="item"><div class="ic">🧵</div><div><h4>Vakmanschap</h4><p>20+ jaar ervaring, geleerd in eigen atelier</p></div></div>
+  <div class="item"><div class="ic">📏</div><div><h4>Precies passend</h4><p>Gratis passen en eerlijk advies</p></div></div>
+  <div class="item"><div class="ic">⚡</div><div><h4>Spoedservice</h4><p>Snel klaar wanneer het past in de planning</p></div></div>
+  <div class="item"><div class="ic">🎓</div><div><h4>Erkend leerbedrijf</h4><p>Erkend leerbedrijf voor de mode-opleiding</p></div></div>
+</div></div></section>
+
+<section id="diensten"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Onze diensten</span><h2>Alles voor uw kleding onder één dak</h2><p>Of het nu gaat om een kleine reparatie of een feestjurk die perfect moet zitten: wij zorgen dat uw kleding er weer als nieuw uitziet.</p></div>
+  <div class="services">
+    <div class="svc tilt reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1641320197434-6ae0ca235048?auto=format&fit=crop&w=800&q=80')"><span class="num">01</span></div><div class="body"><h3>Inkorten &amp; innemen</h3><p>Broeken, rokken, jurken en mouwen op de juiste lengte en maat.</p><ul><li>Broeken en jeans inkorten</li><li>Rokken en jurken innemen</li><li>Mouwen korter maken</li></ul></div></div>
+    <div class="svc tilt reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1560796952-f1c9b838544c?auto=format&fit=crop&w=800&q=80')"><span class="num">02</span></div><div class="body"><h3>Ritsen &amp; reparaties</h3><p>Kapotte rits, losse naad of een scheur? Wij maken het weer heel.</p><ul><li>Ritsen vervangen in jassen en broeken</li><li>Naden en scheuren herstellen</li><li>Knopen en zakken repareren</li></ul></div></div>
+    <div class="svc tilt reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1594938328870-9623159c8c99?auto=format&fit=crop&w=800&q=80')"><span class="num">03</span></div><div class="body"><h3>Pakken &amp; jassen</h3><p>Uw kostuum of jas perfect op maat, voor een verzorgde uitstraling.</p><ul><li>Colberts en pantalons vermaken</li><li>Jassen innemen of herstellen</li><li>Voeringen vervangen</li></ul></div></div>
+    <div class="svc tilt reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1673201229733-69d19c5c4a87?auto=format&fit=crop&w=800&q=80')"><span class="num">04</span></div><div class="body"><h3>Bruids- &amp; feestkleding</h3><p>Voor uw bijzondere dag moet alles kloppen. Wij werken met de grootste zorg.</p><ul><li>Bruidsjurken vermaken</li><li>Galajurken en feestkleding</li><li>Pakken voor bruiloften</li></ul></div></div>
+    <div class="svc tilt reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1457972657980-4c9fddebec8d?auto=format&fit=crop&w=800&q=80')"><span class="num">05</span></div><div class="body"><h3>Gordijnen &amp; tule</h3><p>Gordijnen en vitrage op de juiste lengte, ook brede stoffen en tule.</p><ul><li>Gordijnen inkorten en zomen</li><li>Tule en vitrage zomen</li><li>Ook grote lengtes</li></ul></div></div>
+    <div class="svc tilt reveal"><div class="ph" style="background-image:url('https://images.unsplash.com/photo-1625479142928-c2f2914318f2?auto=format&fit=crop&w=800&q=80')"><span class="num">06</span></div><div class="body"><h3>Spoedservice</h3><p>Heeft u het snel nodig? Vraag naar de mogelijkheden.</p><ul><li>Spoed wanneer de planning het toelaat</li><li>Soms klaar terwijl u wacht</li><li>Bel vooraf voor beschikbaarheid</li></ul></div></div>
+  </div>
+</div></section>
+
+<section class="about" id="over"><div class="wrap">
+  <div class="stack reveal">
+    <div class="p1"></div><div class="p2"></div>
+    <div class="badge"><b>20+</b><span>jaar vakmanschap</span></div>
+  </div>
+  <div class="reveal">
+    <span class="eyebrow">Over ons</span>
+    <h2>Een vakman met passie voor kleding</h2>
+    <p>Achter Acer Kledingreparatie staat een kleermaker met ruim 20 jaar ervaring. Het vak leerde hij in Turkije, waar hij een eigen atelier had. Daar ontwikkelde hij het oog voor detail en de precisie waar klanten hem nu om waarderen.</p>
+    <p>Sinds 2015 helpt hij Rotterdammers vanuit zijn atelier aan de Mijnsherenlaan. Elk kledingstuk krijgt persoonlijke aandacht. U wordt altijd eerlijk geadviseerd over wat wel en niet kan, zodat u nooit voor verrassingen staat.</p>
+    <div class="facts">
+      <div class="fact"><span>🧵</span> 20+ jaar ervaring</div>
+      <div class="fact"><span>🇳🇱🇹🇷</span> Nederlands &amp; Turks</div>
+      <div class="fact"><span>🎓</span> Erkend leerbedrijf</div>
+      <div class="fact"><span>📍</span> Rotterdam-Zuid</div>
+    </div>
+    <a href="#contact" class="btn btn-primary">Kom langs in het atelier →</a>
+  </div>
+</div></section>
+
+<section class="process" id="werkwijze"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow" style="color:var(--sky)">Werkwijze</span><h2>In 4 stappen weer als nieuw</h2><p>Simpel, persoonlijk en zonder gedoe.</p></div>
+  <div class="steps">
+    <div class="step reveal"><div class="n">1</div><h3>Langskomen</h3><p>Breng uw kledingstuk naar het atelier aan de Mijnsherenlaan 206.</p></div>
+    <div class="step reveal"><div class="n">2</div><h3>Passen &amp; advies</h3><p>We bekijken samen wat er moet gebeuren en spelden het af waar nodig.</p></div>
+    <div class="step reveal"><div class="n">3</div><h3>Vakwerk</h3><p>Uw kleding wordt met zorg en precisie hersteld of vermaakt.</p></div>
+    <div class="step reveal"><div class="n">4</div><h3>Ophalen</h3><p>U haalt uw kleding op, perfect passend en klaar om te dragen.</p></div>
+  </div>
+</div></section>
+
+<section><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Impressie</span><h2>Oog voor elk detail</h2></div>
+  <div class="gallery reveal">
+    <div class="g g1"><span>Pakken op maat</span></div>
+    <div class="g g2"><span>Precisiewerk</span></div>
+    <div class="g g3"><span>Handwerk</span></div>
+    <div class="g g4"><span>Jassen &amp; colberts</span></div>
+  </div>
+</div></section>
+
+<section class="reviews" id="reviews"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Reviews</span><h2>Wat klanten zeggen</h2><p>Echte ervaringen van klanten op Google.</p></div>
+  <div class="rhead reveal"><a class="gbadge" href="https://www.google.com/maps/place/?q=place_id:ChIJ_TXPqtIzxEcRfcVUSJ2yMQ0" target="_blank" rel="noopener"><div class="score">4,9</div><div><div class="stars">★★★★★</div><small>op basis van 54 Google-reviews · bekijk alle reviews →</small></div></a></div>
+  <div class="rgrid">
+    <div class="rv tilt reveal"><p>Perfecte en snelle service! Ik ben heel dankbaar. Ik raad iedereen aan om hier te komen.</p><span>Google-review</span></div>
+    <div class="rv tilt reveal"><p>Goede service en kwaliteitswerk. Ik heb hier 6 meter brede tule laten zomen, alles is gedaan zoals ik wilde.</p><span>Google-review</span></div>
+    <div class="rv tilt reveal"><p>Echt geweldig! Een heel aardige man, die meteen aan de slag ging.</p><span>Google-review</span></div>
+    <div class="rv tilt reveal"><p>Beste atelier van Rotterdam, super vriendelijk. Kleding werd altijd goed gerepareerd. Zeker een aanrader!</p><span>Google-review</span></div>
+  </div>
+  <p class="rnote">Reviews vertaald naar het Nederlands. Bekijk de originele reviews op Google.</p>
+</div></section>
+
+<section id="vragen" style="padding-top:20px"><div class="wrap">
+  <div class="head reveal"><span class="eyebrow">Veelgestelde vragen</span><h2>Goed om te weten</h2></div>
+  <div class="faq reveal">
+    <details><summary>Moet ik een afspraak maken?</summary><p>Nee, u kunt tijdens de openingstijden gewoon binnenlopen. Voor grote opdrachten zoals bruidskleding is het handig om even vooraf te bellen.</p></details>
+    <details><summary>Wat kost een reparatie?</summary><p>De prijs hangt af van het kledingstuk en het werk. U krijgt in het atelier altijd vooraf een duidelijke prijs, zodat u weet waar u aan toe bent.</p></details>
+    <details><summary>Hoe snel is mijn kleding klaar?</summary><p>Dat hangt af van de drukte en het soort werk. Heeft u haast? Vraag naar onze spoedservice. Als de planning het toelaat, kunnen we het sneller voor u doen.</p></details>
+    <details><summary>Kan ik mijn kleding laten passen?</summary><p>Ja, passen en advies horen erbij. Zo zorgen we dat het eindresultaat precies goed zit.</p></details>
+    <details><summary>Welke talen spreekt u?</summary><p>U kunt bij ons terecht in het Nederlands en het Turks.</p></details>
+  </div>
+</div></section>
+
+<section class="contact" id="contact" style="padding-top:20px"><div class="wrap">
+  <div class="ccard reveal">
+    <h2>Kom langs</h2>
+    <p>Loop binnen of bel ons. We helpen u graag verder.</p>
+    <div class="row"><div class="ic">📍</div><div><small>Adres</small><b>Mijnsherenlaan 206<br>3083 BZ Rotterdam</b></div></div>
+    <div class="row"><div class="ic">📞</div><div><small>Telefoon</small><b><a href="tel:+31643041864">06-43041864</a></b></div></div>
+    <div class="row"><div class="ic">🕘</div><div style="flex:1"><small>Openingstijden</small>
+      <table class="hours" id="hours">
+        <tr data-d="1"><td>Maandag</td><td>9:00 – 18:00</td></tr>
+        <tr data-d="2"><td>Dinsdag</td><td>9:00 – 18:00</td></tr>
+        <tr data-d="3"><td>Woensdag</td><td>9:00 – 18:00</td></tr>
+        <tr data-d="4"><td>Donderdag</td><td>9:00 – 18:00</td></tr>
+        <tr data-d="5"><td>Vrijdag</td><td>9:00 – 18:00</td></tr>
+        <tr data-d="6"><td>Zaterdag</td><td>9:00 – 17:00</td></tr>
+        <tr data-d="0"><td>Zondag</td><td>Gesloten</td></tr>
+      </table>
+      <span class="status" id="status"></span>
+    </div></div>
+  </div>
+  <div class="map reveal"><iframe loading="lazy" title="Kaart Acer Kledingreparatie" src="https://maps.google.com/maps?q=Mijnsherenlaan%20206%2C%203083%20BZ%20Rotterdam&z=16&output=embed"></iframe></div>
+</div></section>
+
+<div class="band"><div class="wrap"><div class="box reveal">
+  <div><h2>Uw kleding verdient vakmanschap</h2><p>Bel direct of kom langs aan de Mijnsherenlaan 206.</p></div>
+  <a href="tel:+31643041864" class="btn">📞 06-43041864</a>
+</div></div></div>
+
+<footer><div class="wrap">
+  <div class="top">
+    <div class="brand"><div class="mark">✂</div><div><b>Acer</b><small>Kledingreparatie</small></div></div>
+    <div>Mijnsherenlaan 206, 3083 BZ Rotterdam<br>06-43041864</div>
+    <div>Ma–Vr 9:00–18:00<br>Za 9:00–17:00 · Zo gesloten</div>
+  </div>
+  <div class="bottom"><span>© <span id="y"></span> Acer Kledingreparatie · KvK 64273946</span><span>Website door Furkan Acer</span></div>
+</div></footer>
+
+<a href="tel:+31643041864" class="callfab" aria-label="Bel Acer Kledingreparatie">📞</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+// nav
+const nav=document.getElementById('nav');addEventListener('scroll',()=>nav.classList.toggle('scrolled',scrollY>10));
+document.getElementById('burger').onclick=()=>document.getElementById('menu').classList.toggle('open');
+document.querySelectorAll('#menu a').forEach(a=>a.onclick=()=>document.getElementById('menu').classList.remove('open'));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+// parallax hero
+const hb=document.getElementById('heroBg');addEventListener('scroll',()=>{if(scrollY<1000)hb.style.transform='scale(1.08) translateY('+scrollY*0.3+'px)'});
+// 3D tilt cards
+if(matchMedia('(hover:hover)').matches){document.querySelectorAll('.tilt').forEach(c=>{
+ c.addEventListener('mousemove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+x*14+'deg) rotateX('+(-y*14)+'deg) translateY(-6px)'});
+ c.addEventListener('mouseleave',()=>c.style.transform='')})}
+// open status (Amsterdam time)
+(function(){const now=new Date(new Date().toLocaleString('en-US',{timeZone:'Europe/Amsterdam'}));const d=now.getDay(),h=now.getHours()+now.getMinutes()/60;
+ const row=document.querySelector('#hours tr[data-d="'+d+'"]');if(row)row.classList.add('today');
+ const close=d===0?0:(d===6?17:18);const open=d!==0&&h>=9&&h<close;const s=document.getElementById('status');
+ s.textContent=open?'● Nu geopend':'● Nu gesloten';if(!open)s.classList.add('closed');
+ if(open)document.getElementById('openNow').textContent='Nu geopend · vandaag tot '+close+':00';})();
+// 3D spool (three.js)
+(function(){if(!window.THREE)return;const cv=document.getElementById('spool');
+ const r=new THREE.WebGLRenderer({canvas:cv,antialias:true,alpha:true});r.setPixelRatio(Math.min(devicePixelRatio,2));
+ const sc=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,100);cam.position.set(0,2.2,11.5);cam.lookAt(0,-.2,0);
+ function size(){const w=cv.clientWidth,h=cv.clientHeight;r.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()}size();addEventListener('resize',size);
+ sc.add(new THREE.AmbientLight(0xffffff,.55));const dl=new THREE.DirectionalLight(0xffffff,.75);dl.position.set(4,6,6);sc.add(dl);
+ const pl=new THREE.PointLight(0x4da3ff,1.4,20);pl.position.set(-4,-2,4);sc.add(pl);
+ const g=new THREE.Group();sc.add(g);
+ const wood=new THREE.MeshStandardMaterial({color:0xd9b48a,roughness:.6});
+ const cap=new THREE.CylinderGeometry(1.55,1.55,.32,64);
+ const top=new THREE.Mesh(cap,wood);top.position.y=1.55;g.add(top);const bot=top.clone();bot.position.y=-1.55;g.add(bot);
+ const core=new THREE.Mesh(new THREE.CylinderGeometry(.55,.55,3,48),wood);g.add(core);
+ const thread=new THREE.MeshStandardMaterial({color:0x1e5eff,roughness:.45,metalness:.1});
+ for(let i=0;i<34;i++){const t=new THREE.Mesh(new THREE.TorusGeometry(1.12,.075,12,80),thread);t.rotation.x=Math.PI/2;t.position.y=-1.3+i*.079;g.add(t)}
+ const hole=new THREE.Mesh(new THREE.CylinderGeometry(.22,.22,.34,32),new THREE.MeshStandardMaterial({color:0x5a3d22}));hole.position.y=1.56;g.add(hole);
+ // loose thread + needle
+ const pts=[];for(let i=0;i<=60;i++){const t=i/60;pts.push(new THREE.Vector3(1.15+t*1.6,.6-t*1.9+Math.sin(t*6)*.25,Math.cos(t*4)*.4))}
+ const loose=new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts),80,.035,8),thread);g.add(loose);
+ const steel=new THREE.MeshStandardMaterial({color:0xdfe6ef,metalness:.95,roughness:.18});
+ const needle=new THREE.Mesh(new THREE.CylinderGeometry(.03,.006,2.2,16),steel);needle.position.set(2.85,-1.75,.1);needle.rotation.z=.9;g.add(needle);
+ g.rotation.x=.25;g.scale.setScalar(.92);let drag=false,px=0,vy=.006,ry=0;
+ cv.addEventListener('pointerdown',e=>{drag=true;px=e.clientX;cv.style.cursor='grabbing'});
+ addEventListener('pointerup',()=>{drag=false;cv.style.cursor='grab'});
+ addEventListener('pointermove',e=>{if(drag){vy=(e.clientX-px)*.0012;px=e.clientX}});
+ (function loop(t){requestAnimationFrame(loop);if(!drag)vy+=(0.006-vy)*.02;g.rotation.y+=vy;g.position.y=Math.sin((t||0)/900)*.12;r.render(sc,cam)})();
+})();
+</script>
+</body>
+</html>
