@@ -91,8 +91,9 @@ section{padding:100px 0}
 .about .wrap{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}
 .stack{position:relative;height:540px;perspective:1000px}
 .stack .p1,.stack .p2{position:absolute;border-radius:22px;background-size:cover;background-position:center;box-shadow:0 30px 70px rgba(10,26,51,.25)}
-.stack .p1{left:0;top:0;width:78%;height:82%;background-image:url("https://images.unsplash.com/photo-1626274890657-e28d5b65b04b?auto=format&fit=crop&w=900&q=80");transform:rotateY(8deg)}
-.stack .p2{right:0;bottom:0;width:52%;height:52%;background-image:url("https://images.unsplash.com/photo-1578353022142-09264fd64295?auto=format&fit=crop&w=700&q=80");border:8px solid #fff;transform:rotateY(-10deg) translateZ(40px)}
+.stack .p1{left:0;top:0;width:100%;height:58%;background-image:url("winkel.avif");transform:rotateY(3deg)}
+.stack .p2{right:0;bottom:0;width:50%;height:44%;background-image:url("https://images.unsplash.com/photo-1578353022142-09264fd64295?auto=format&fit=crop&w=700&q=80");border:8px solid #fff;transform:rotateY(-10deg) translateZ(40px)}
+.cap{position:absolute;left:14px;top:14px;background:rgba(255,255,255,.95);color:var(--navy);font-weight:600;font-size:13px;padding:7px 14px;border-radius:30px;box-shadow:0 6px 16px rgba(0,0,0,.15)}
 .badge{position:absolute;left:6%;bottom:6%;z-index:3;background:linear-gradient(135deg,var(--navy2),var(--blue));color:#fff;border-radius:18px;padding:20px 24px;box-shadow:0 20px 40px rgba(30,94,255,.35);animation:float 5s ease-in-out infinite}
 .badge b{font-family:"Playfair Display",serif;font-size:38px;display:block;line-height:1}
 .badge span{font-size:13px;color:#cfe0ff}
@@ -271,7 +272,7 @@ footer .bottom{padding-top:22px;display:flex;justify-content:space-between;flex-
 
 <section class="about" id="over"><div class="wrap">
   <div class="stack reveal">
-    <div class="p1"></div><div class="p2"></div>
+    <div class="p1"><span class="cap">📍 Onze winkel aan de Mijnsherenlaan 206</span></div><div class="p2"></div>
     <div class="badge"><b>20+</b><span>jaar vakmanschap</span></div>
   </div>
   <div class="reveal">
